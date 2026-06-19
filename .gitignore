@@ -1,0 +1,8 @@
+# Ignore downloaded photos and data
+fotos_com_marca_dagua/
+XX_GRUPO_02_XX/
+XX_GRUPO_DESCONTRAIDA_XX/
+XX_OFICIAL_XX/
+page_source.html
+*.png
+__pycache__/
